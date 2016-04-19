@@ -10,4 +10,6 @@ Learn more by reading past discussions or checking out the [FAQ](FAQ)
 * [Initial Discussion](Initial-CodeNewbie-discussion)
 * [Spec Discussion](Spec-Discussion-3-28)
 
+Also look at the discussion happening on specific topics over in the [issues](https://github.com/genericallyloud/codehike/issues).
+
 _From community at [Code Newbie](http://www.codenewbie.org/)_
