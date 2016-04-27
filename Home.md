@@ -9,6 +9,7 @@ Learn more by reading past discussions or checking out the [FAQ](FAQ)
 
 * [Initial Discussion](Initial-CodeNewbie-discussion)
 * [Spec Discussion](Spec-Discussion-3-28)
+* [Google Hangout Discussion 4-26](https://www.youtube.com/watch?v=r5N028S2My4)
 
 Also look at the discussion happening on specific topics over in the [issues](https://github.com/genericallyloud/codehike/issues).
 
