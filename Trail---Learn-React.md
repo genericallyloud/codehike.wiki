@@ -4,7 +4,7 @@
 **joseph_rex**: oh yes @jami here [React.js Fundamentals: The best place to become familiar with React.js and the React.js Ecosystem](http://courses.reactjsprogram.com/courses/reactjsfundamentals)
 The React.js Fundamentals course is the best place to start learning React.js and the React.js ecosystem (55KB)
 
-**cky**: I taught myself React from reading the official documentation, but then I’m not a “code newbie” and can’t comment on how easy it would be for a code newbie to learn React from the official docs. Hopefully not too hard!
+**cky**: I taught myself React from reading the [official documentation](https://facebook.github.io/react/index.html), but then I’m not a “code newbie” and can’t comment on how easy it would be for a code newbie to learn React from the official docs. Hopefully not too hard!
 
 **jami** : I think if we were making a Learn React Trail, first step would probably to read what it is, or learn how to write Hello World.
 
