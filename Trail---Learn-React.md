@@ -1,3 +1,4 @@
+_The front end of Codehike is going to be built with React. For anyone who doesn't know React I thought we could build a trail that also would help anyone who wants to contribute get started with the library._
 
 **jami**: Is there any place out side [code school](https://www.codeschool.com/courses/powering-up-with-react) to learn react?
 
